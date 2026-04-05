@@ -1,0 +1,31 @@
+# AI
+groq
+
+# Agent Framework
+langchain
+langchain-groq
+langgraph
+
+# Database / Memory
+supabase
+
+# API Server
+fastapi
+uvicorn
+
+# HTTP requests
+httpx
+requests
+
+# Environment
+python-dotenv
+
+# Data handling
+pydantic
+
+# AI detection utilities
+numpy
+scikit-learn
+
+# Async support
+aiohttp
